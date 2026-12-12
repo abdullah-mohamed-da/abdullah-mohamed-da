@@ -1,0 +1,11 @@
+# Abdullah Mohamed
+
+Junior data engineer in Tanta, Egypt.
+
+I study Business Administration at Tanta University, and I build data pipelines on Azure. I care most about the part where the numbers have to match.
+
+**What I've built:** the Gold layer of a team retail data platform on Azure — the dimensional star schema, the Silver to Gold PySpark transformations, and a reconciliation suite that proves the Gold layer matches the source: 112,108 fact rows, matching totals, zero orphans.
+
+**Tools:** Azure Synapse Analytics · Apache Spark · PySpark · SQL · Python · Azure Data Lake Storage Gen2
+
+[LinkedIn](https://www.linkedin.com/in/abdullah-mohamed-data) · hhffh2626@gmail.com
