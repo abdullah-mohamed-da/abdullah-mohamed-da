@@ -9,3 +9,4 @@ I study Business Administration at Tanta University, and I build data pipelines 
 **Tools:** Azure Synapse Analytics · Apache Spark · PySpark · SQL · Python · Azure Data Lake Storage Gen2
 
 [LinkedIn](https://www.linkedin.com/in/abdullah-mohamed-data) · hhffh2626@gmail.com
+[Portfolio](https://abdullah-mohamed-da.github.io/portfolio/)
